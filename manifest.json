@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Kinorium adjustments",
+    "version": "1.0",
+    "description": "A little adjustments for kinorium UI",
+    "content_scripts": [
+        {
+            "matches": ["https://ru.kinorium.com/*"],
+            "js": ["content.js"],
+            "run_at": "document_idle"
+        }
+    ]
+}
